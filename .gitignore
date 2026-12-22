@@ -1,0 +1,27 @@
+# Credenciales y configuracion de Oracle Cloud (OCI)
+*.pem
+*.key
+*.p12
+*.jks
+*.sso
+*.ora
+*wallet*
+*Wallet*
+.oci/
+.env
+secrets.*
+
+# Datos reales y archivos operativos de obra (nunca subir a GitHub)
+*.xlsx
+*.xls
+*.csv
+*.pdf
+guias-reales/
+vales-reales/
+datos-obra/
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
